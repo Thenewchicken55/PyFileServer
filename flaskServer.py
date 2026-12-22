@@ -124,4 +124,4 @@ def delete_file(filename):
         abort(404)
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=8079, debug=True)
+    app.run(host="0.0.0.0", port=8079)
